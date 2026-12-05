@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "max_succ_unification",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

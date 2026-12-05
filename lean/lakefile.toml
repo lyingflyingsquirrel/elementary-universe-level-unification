@@ -1,0 +1,6 @@
+name = "max_succ_unification"
+version = "0.1.0"
+defaultTargets = ["MaxSuccUnification"]
+
+[[lean_lib]]
+name = "MaxSuccUnification"
